@@ -1,5 +1,5 @@
 name: タスク
-description: リファクタリング・ドキュメント・CI など（バグ・機能追加以外）
+description: リファクタリング、ドキュメント、CI など（バグ、機能追加以外）
 title: "[Task] "
 labels: ["task"]
 body:
