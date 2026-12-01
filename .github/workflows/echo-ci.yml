@@ -11,4 +11,4 @@ jobs:
   echo:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "Welcome to GitHub Actions! I'm takanasi314."
+      - run: echo "Welcome to GitHub Actions!"
