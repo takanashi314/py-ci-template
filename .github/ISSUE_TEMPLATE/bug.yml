@@ -1,5 +1,5 @@
-name: バグ
-description: 期待どおりに動かない不具合
+name: バグ、エラー
+description: 期待どおりに動かない、エラーで止まる。
 title: "[Bug] "
 labels: ["bug"]
 body:

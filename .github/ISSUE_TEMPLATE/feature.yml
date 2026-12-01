@@ -1,5 +1,5 @@
-name: 機能追加
-description: 動作が増える・変わる変更
+name: 機能追加・機能変更
+description: 新規機能の追加・既存機能の変更
 title: "[Feature] "
 labels: ["enhancement"]
 body:
