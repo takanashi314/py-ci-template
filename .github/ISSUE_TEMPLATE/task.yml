@@ -1,35 +1,44 @@
 name: タスク
-description: リファクタリング、ドキュメント整備、設定変更など、バグでも機能追加でもない作業を記録する
-title: "[Task]: "
+description: リファクタリング・ドキュメント・CI など（バグ・機能追加以外）
+title: "[Task] "
 labels: ["task"]
 body:
   - type: textarea
-    id: what
+    id: summary
     attributes:
-      label: やること
-      placeholder: 例）README にセットアップ手順を書く
+      label: 概要
+      placeholder: "`app.py` の HTML をテンプレートファイルに分ける。"
     validations:
       required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: 詳細
+      description: 背景、手順、参考リンクなど。
+      placeholder: |
+        **背景**
+        HTML が Python の文字列に直接書かれていて、編集しにくい。
+
+        **手順**
+        1. HTML を `templates/index.html` に移す
+        2. `render_template` で表示する
+
+        **参考**
+        - https://flask.palletsprojects.com/en/stable/quickstart/#rendering-templates
 
   - type: textarea
     id: done
     attributes:
       label: 完了条件
-      description: これができたら Issue を閉じる、という基準。
-      value: "- [ ] "
+      description: 満たしたらクローズする基準。
+      placeholder: |
+        - [ ] 画面の見た目を変えずに、HTML が `templates/` に移っている
 
   - type: textarea
     id: out-of-scope
     attributes:
-      label: やらないこと
-      description: この Issue では扱わないこと。気になったら別の Issue に切り出す。
+      label: スコープ外
+      description: この Issue で扱わないこと。
       placeholder: |
-        例）
-        - 英語版の README は作らない
-        - 既存コードのリファクタリングはしない
-
-  - type: textarea
-    id: notes
-    attributes:
-      label: メモ
-      description: 背景、参考リンク、気づいたことなど。
+        - CSS の追加

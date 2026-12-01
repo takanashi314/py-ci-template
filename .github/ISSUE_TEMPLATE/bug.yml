@@ -1,0 +1,44 @@
+name: バグ、エラー
+description: 期待どおりに動かない、エラーで止まる。
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 概要
+      placeholder: 名前を空欄のまま送信すると、「こんにちは、さん」と表示される。
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: 詳細
+      description: 再現手順、ログ、環境など。
+      placeholder: |
+        **再現手順**
+        1. トップページ（`/`）を開く
+        2. 名前を空欄のまま「送信」を押す
+
+        **ログ**
+        なし（エラーは出ない）
+
+        **環境**
+        - Python 3.15, Flask 3.1, Google Chrome
+
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      description: 満たしたらクローズする基準。
+      placeholder: |
+        - [ ] 名前が空欄のときは「名前を入力してください」と表示される
+
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: スコープ外
+      description: この Issue で扱わないこと。
+      placeholder: |
+        - 入力欄のデザインの見直し
