@@ -1,11 +1,262 @@
+# ==================================================
+# Common
+# ==================================================
+
 # Python-generated files
 __pycache__/
 *.py[oc]
+*$py.class
+
+# C extensions
+*.so
+*.pyd
+
+# Build artifacts
 build/
 dist/
 wheels/
+sdist/
+share/python-wheels/
+MANIFEST
+
+# Package metadata
 *.egg-info
+*.egg
+.eggs/
+
+# pip and PDM working files
+pip-log.txt
+pip-delete-this-directory.txt
+__pypackages__/
 
 # Virtual environments
 .venv
-.convos
+venv/
+/env/
+/ENV/
+env.bak/
+venv.bak/
+
+# Flask
+instance/
+.webassets-cache
+flask_session/
+
+# Django
+local_settings.py
+staticfiles/
+
+# FastAPI Cloud
+.fastapicloud/
+
+# User uploads
+/media/
+uploads/
+
+# Translations
+*.mo
+
+# Celery
+celerybeat-schedule
+celerybeat-schedule.*
+celerybeat.pid
+
+# Redis
+*.rdb
+*.aof
+appendonlydir/
+
+# PostgreSQL
+.pgpass
+
+# Process files
+*.pid
+*.sock
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite3-journal
+
+# Database dumps
+*.dump
+*.backup
+*.sql.gz
+
+# Docker
+*compose.override.yml
+*compose.override.yaml
+
+# Docker volume data
+pgdata/
+postgres-data/
+postgres_data/
+redis-data/
+redis_data/
+
+# Node.js
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+*.env
+.envrc
+
+# Private keys and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+
+# SSH private keys
+id_rsa
+id_ecdsa
+id_ed25519
+
+# Secret files
+secrets/
+
+# act
+.secrets
+
+# Google Cloud credentials
+*service-account*.json
+*credentials*.json
+client_secret*.json
+application_default_credentials.json
+gha-creds-*.json
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+
+# Terraform local overrides
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform CLI config
+.terraformrc
+terraform.rc
+
+# General caches
+.cache/
+
+# Ruff
+.ruff_cache/
+
+# djLint
+.djlint_cache/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre
+.pyre/
+
+# pytype
+.pytype/
+
+# Tests
+.pytest_cache/
+.hypothesis/
+.tox/
+.nox/
+nosetests.xml
+
+# Coverage
+.coverage
+.coverage.*
+htmlcov/
+coverage.xml
+*.cover
+*.py.cover
+
+# Documentation build output
+docs/_build/
+/site
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+profile_default/
+ipython_config.py
+
+# Logs
+*.log
+*.log.*
+/logs/
+/log/
+
+# Temporary files
+*.tmp
+*.bak
+tmp/
+temp/
+
+# Claude Code
+# Shared: CLAUDE.md, rules, commands, agents, skills
+# Local: settings, hooks, runtime state, CLAUDE.local.md
+# Personal commands, agents and skills go in ~/.claude/
+**/.claude/*
+!**/.claude/CLAUDE.md
+!**/.claude/rules/
+!**/.claude/commands/
+!**/.claude/agents/
+!**/.claude/skills/
+CLAUDE.local.md
+
+# VS Code
+# Shared: extensions.json
+# Local: settings and everything else
+.vscode/*
+!.vscode/extensions.json
+.history/
+
+# JetBrains
+.idea/
+
+# Vim and Emacs
+[._]*.sw[a-p]
+[._]sw[a-p]
+*~
+\#*\#
+.\#*
+
+# Other editors
+.ropeproject
+.spyderproject
+.spyproject
+*.sublime-workspace
+
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# WSL
+*:Zone.Identifier
+
+# ==================================================
+# Personal
+# ==================================================
+
+# Personal caches
+.dev_cache/
+
+# Personal notes, conversation logs, reviews
+.docs/
+.convos/
