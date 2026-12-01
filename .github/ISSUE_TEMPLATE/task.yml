@@ -7,7 +7,7 @@ body:
     id: summary
     attributes:
       label: 概要
-      placeholder: GitHub Actions で pytest を実行する。
+      placeholder: "`app.py` の HTML をテンプレートファイルに分ける。"
     validations:
       required: true
 
@@ -18,14 +18,14 @@ body:
       description: 背景、手順、参考リンクなど。
       placeholder: |
         **背景**
-        テストを手動で実行しており、実行し忘れることがある。
+        HTML が Python の文字列に直接書かれていて、編集しにくい。
 
         **手順**
-        1. `echo-ci.yml` の echo ステップを削除する
-        2. `uv sync` → `uv run pytest` のステップを追加する
+        1. HTML を `templates/index.html` に移す
+        2. `render_template` で表示する
 
         **参考**
-        - https://docs.astral.sh/uv/guides/integration/github/
+        - https://flask.palletsprojects.com/en/stable/quickstart/#rendering-templates
 
   - type: textarea
     id: done
@@ -33,7 +33,7 @@ body:
       label: 完了条件
       description: 満たしたらクローズする基準。
       placeholder: |
-        - [ ] push 時に pytest が実行される
+        - [ ] 画面の見た目を変えずに、HTML が `templates/` に移っている
 
   - type: textarea
     id: out-of-scope
@@ -41,4 +41,4 @@ body:
       label: スコープ外
       description: この Issue で扱わないこと。
       placeholder: |
-        - カバレッジ計測
+        - CSS の追加

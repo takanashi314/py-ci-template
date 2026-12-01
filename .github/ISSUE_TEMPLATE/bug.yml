@@ -7,7 +7,7 @@ body:
     id: summary
     attributes:
       label: 概要
-      placeholder: "`uv run py-ci-template` を実行すると `ModuleNotFoundError` で終了する。"
+      placeholder: 名前を空欄のまま送信すると、「こんにちは、さん」と表示される。
     validations:
       required: true
 
@@ -18,18 +18,14 @@ body:
       description: 再現手順、ログ、環境など。
       placeholder: |
         **再現手順**
-        1. `uv sync`
-        2. `uv run py-ci-template`
+        1. トップページ（`/`）を開く
+        2. 名前を空欄のまま「送信」を押す
 
         **ログ**
-        ```
-        Traceback (most recent call last):
-          ...
-        ModuleNotFoundError: No module named 'py_ci_template'
-        ```
+        なし（エラーは出ない）
 
         **環境**
-        - Ubuntu 24.04 (WSL2) / Python 3.15 / uv 0.13
+        - Python 3.15, Flask 3.1, Google Chrome
 
   - type: textarea
     id: done
@@ -37,7 +33,7 @@ body:
       label: 完了条件
       description: 満たしたらクローズする基準。
       placeholder: |
-        - [ ] `uv run py-ci-template` が正常終了する
+        - [ ] 名前が空欄のときは「名前を入力してください」と表示される
 
   - type: textarea
     id: out-of-scope
@@ -45,4 +41,4 @@ body:
       label: スコープ外
       description: この Issue で扱わないこと。
       placeholder: |
-        - エラーメッセージの文言の見直し
+        - 入力欄のデザインの見直し
