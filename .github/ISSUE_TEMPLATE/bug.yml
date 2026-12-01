@@ -39,6 +39,6 @@ body:
     id: out-of-scope
     attributes:
       label: スコープ外
-      description: この Issue で扱わないこと。
+      description: このIssueで扱わないこと。
       placeholder: |
         - 入力欄のデザインの見直し
