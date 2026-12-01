@@ -1,0 +1,35 @@
+name: タスク
+description: リファクタリング、ドキュメント整備、設定変更など、バグでも機能追加でもない作業を記録する
+title: "[Task]: "
+labels: ["task"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: やること
+      placeholder: 例）README にセットアップ手順を書く
+    validations:
+      required: true
+
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      description: これができたら Issue を閉じる、という基準。
+      value: "- [ ] "
+
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: やらないこと
+      description: この Issue では扱わないこと。気になったら別の Issue に切り出す。
+      placeholder: |
+        例）
+        - 英語版の README は作らない
+        - 既存コードのリファクタリングはしない
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: メモ
+      description: 背景、参考リンク、気づいたことなど。
