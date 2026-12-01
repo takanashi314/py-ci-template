@@ -1,0 +1,43 @@
+name: 機能追加
+description: 動作が増える・変わる変更
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 概要
+      placeholder: "`py-ci-template --version` でバージョンを表示できるようにする。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: 詳細
+      description: 背景、方針、検討した代替案など。
+      placeholder: |
+        **背景**
+        インストール済みのバージョンを確認する手段がない。
+
+        **方針**
+        `importlib.metadata` で pyproject.toml のバージョンを読み取る。
+
+        **代替案**
+        - コードにバージョンを直書きする → pyproject.toml と二重管理になるため不採用
+
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      description: 満たしたらクローズする基準。
+      placeholder: |
+        - [ ] `py-ci-template --version` で `0.1.0` と表示される
+
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: スコープ外
+      description: この Issue で扱わないこと。
+      placeholder: |
+        - `--help` の表示内容の見直し

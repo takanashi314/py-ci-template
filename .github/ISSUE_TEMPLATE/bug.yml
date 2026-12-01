@@ -1,0 +1,48 @@
+name: バグ
+description: 期待どおりに動かない不具合
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: 概要
+      placeholder: "`uv run py-ci-template` を実行すると `ModuleNotFoundError` で終了する。"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: 詳細
+      description: 再現手順、ログ、環境など。
+      placeholder: |
+        **再現手順**
+        1. `uv sync`
+        2. `uv run py-ci-template`
+
+        **ログ**
+        ```
+        Traceback (most recent call last):
+          ...
+        ModuleNotFoundError: No module named 'py_ci_template'
+        ```
+
+        **環境**
+        - Ubuntu 24.04 (WSL2) / Python 3.15 / uv 0.13
+
+  - type: textarea
+    id: done
+    attributes:
+      label: 完了条件
+      description: 満たしたらクローズする基準。
+      placeholder: |
+        - [ ] `uv run py-ci-template` が正常終了する
+
+  - type: textarea
+    id: out-of-scope
+    attributes:
+      label: スコープ外
+      description: この Issue で扱わないこと。
+      placeholder: |
+        - エラーメッセージの文言の見直し
