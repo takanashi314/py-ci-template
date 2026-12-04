@@ -1,5 +1,5 @@
 name: タスク
-description: リファクタリング・ドキュメント・CI など（バグ・機能追加以外）
+description: リファクタリング、ドキュメント、CIなど（バグ、機能追加以外）
 title: "[Task] "
 labels: ["task"]
 body:
@@ -7,7 +7,7 @@ body:
     id: summary
     attributes:
       label: 概要
-      placeholder: "`app.py` の HTML をテンプレートファイルに分ける。"
+      placeholder: "`app.py`のHTMLをテンプレートファイルに分ける。"
     validations:
       required: true
 
@@ -18,11 +18,11 @@ body:
       description: 背景、手順、参考リンクなど。
       placeholder: |
         **背景**
-        HTML が Python の文字列に直接書かれていて、編集しにくい。
+        HTMLがPythonの文字列に直接書かれていて、編集しにくい。
 
         **手順**
-        1. HTML を `templates/index.html` に移す
-        2. `render_template` で表示する
+        1. HTMLを`templates/index.html`に移す
+        2. `render_template`で表示する
 
         **参考**
         - https://flask.palletsprojects.com/en/stable/quickstart/#rendering-templates
@@ -33,12 +33,12 @@ body:
       label: 完了条件
       description: 満たしたらクローズする基準。
       placeholder: |
-        - [ ] 画面の見た目を変えずに、HTML が `templates/` に移っている
+        - [ ] 画面の見た目を変えずに、HTMLが`templates/`に移っている
 
   - type: textarea
     id: out-of-scope
     attributes:
       label: スコープ外
-      description: この Issue で扱わないこと。
+      description: このIssueで扱わないこと。
       placeholder: |
-        - CSS の追加
+        - CSSの追加

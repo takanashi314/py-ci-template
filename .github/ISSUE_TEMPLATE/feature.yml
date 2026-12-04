@@ -1,5 +1,5 @@
-name: 機能追加・機能変更
-description: 新規機能の追加・既存機能の変更
+name: 機能追加、機能変更
+description: 新規機能の追加、既存機能の変更
 title: "[Feature] "
 labels: ["enhancement"]
 body:
@@ -21,7 +21,7 @@ body:
         いつ開いても「こんにちは」と表示される。
 
         **方針**
-        `/hello` で今の時刻を見て、「おはよう」「こんにちは」「こんばんは」を切り替える。
+        `/hello`で今の時刻を見て、「おはよう」、「こんにちは」、「こんばんは」を切り替える。
 
         **代替案**
         - 時間帯を利用者に選んでもらう → 入力の手間が増えるため不採用
@@ -32,12 +32,12 @@ body:
       label: 完了条件
       description: 満たしたらクローズする基準。
       placeholder: |
-        - [ ] 朝 9 時に送信すると「おはよう、○○さん」と表示される
+        - [ ] 朝9時に送信すると「おはよう、○○さん」と表示される
 
   - type: textarea
     id: out-of-scope
     attributes:
       label: スコープ外
-      description: この Issue で扱わないこと。
+      description: このIssueで扱わないこと。
       placeholder: |
         - タイムゾーンの設定
