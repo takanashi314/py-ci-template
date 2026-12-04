@@ -1,7 +1,7 @@
 [project]
 name = "py-ci-template"
 version = "0.1.0"
-description = "Add your description here"
+description = "A uv-managed Python project template with CI"
 readme = "README.md"
 authors = [
     { name = "Takanashi", email = "tnbirds314@gmail.com" }
