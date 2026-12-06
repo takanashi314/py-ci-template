@@ -16,3 +16,15 @@
 
 - version: 0.13.13
   - `uv self upgrade`でビルドシステムも更新されたので、uvのバージョンと同一である。
+
+### pre-commit
+
+- version: 4.7.0
+
+### pre-commit-hooks
+
+- version: 6.0.0
+
+> [!CAUTION]
+>
+> `pre-commit-hooks`は依存関係に追加していない。
