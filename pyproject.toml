@@ -1,7 +1,7 @@
 [project]
 name = "py-ci-template"
 version = "0.1.0"
-description = "Add your description here"
+description = "A uv-managed Python project template with CI"
 readme = "README.md"
 authors = [
     { name = "Takanashi", email = "tnbirds314@gmail.com" }
@@ -13,5 +13,5 @@ dependencies = []
 py-ci-template = "py_ci_template:main"
 
 [build-system]
-requires = ["uv_build>=0.13.10,<0.14.0"]
+requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
