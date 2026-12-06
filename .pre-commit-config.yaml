@@ -2,7 +2,13 @@
 minimum_pre_commit_version: "4.7.0"
 default_install_hook_types: [pre-commit]
 default_stages: [pre-commit]
-exclude: ^(vendor/|dist/|.*\.min\.js$)
+# .gitignoreで外したファイルはフックの対象にならないので、ここには書かない
+exclude: |
+  (?x)^(
+      uv\.lock              # uvが生成するロックファイル
+    | (.*/)?vendor/.*       # 外部から取り込んだコード
+    | .*\.min\.(js|css)     # 圧縮済みのJavaScriptとCSS
+  )$
 
 repos:
   - repo: https://github.com/pre-commit/pre-commit-hooks
