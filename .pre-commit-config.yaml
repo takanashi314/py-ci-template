@@ -5,9 +5,9 @@ default_stages: [pre-commit]
 # .gitignoreで外したファイルはフックの対象にならないので、ここには書かない
 exclude: |
   (?x)^(
-      uv\.lock              # uvが生成するロックファイル
-    | (.*/)?vendor/.*       # 外部から取り込んだコード
-    | .*\.min\.(js|css)     # 圧縮済みのJavaScriptとCSS
+      uv\.lock
+    | (.*/)?vendor/.*
+    | .*\.min\.(js|css)
   )$
 
 repos:
