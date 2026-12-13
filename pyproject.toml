@@ -30,4 +30,7 @@ include = [
   "scripts/**/*.py",
   "pyproject.toml",
 ]
+extend-exclude = [
+  "migrations/",
+]
 output-format = "grouped"
