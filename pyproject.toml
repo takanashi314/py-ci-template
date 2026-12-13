@@ -30,3 +30,4 @@ include = [
   "scripts/**/*.py",
   "pyproject.toml",
 ]
+output-format = "grouped"
