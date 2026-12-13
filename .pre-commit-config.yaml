@@ -1,0 +1,30 @@
+minimum_pre_commit_version: "4.7.0"
+default_install_hook_types: [pre-commit]
+default_stages: [pre-commit]
+exclude: |
+  (?x)^(
+      uv\.lock
+    | (.*/)?vendor/.*
+    | .*\.min\.(js|css)
+  )$
+
+repos:
+  - repo: https://github.com/pre-commit/pre-commit-hooks
+    rev: v6.0.0
+    hooks:
+      - id: trailing-whitespace
+        args: [--markdown-linebreak-ext=md]
+      - id: end-of-file-fixer
+      - id: check-yaml
+        args: [--allow-multiple-documents]
+      - id: check-json
+      - id: check-toml
+      - id: check-added-large-files
+        args: [--maxkb=500]
+      - id: check-merge-conflict
+      - id: check-case-conflict
+      - id: mixed-line-ending
+        args: [--fix=lf]
+      - id: detect-private-key
+      - id: check-executables-have-shebangs
+      - id: check-shebang-scripts-are-executable
