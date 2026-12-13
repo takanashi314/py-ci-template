@@ -34,3 +34,4 @@ extend-exclude = [
   "migrations/",
 ]
 output-format = "grouped"
+respect-gitignore = false
