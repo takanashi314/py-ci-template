@@ -33,5 +33,5 @@ include = [
 extend-exclude = [
   "migrations",
 ]
-output-format = "grouped"
 respect-gitignore = false
+output-format = "grouped"
