@@ -17,7 +17,7 @@
 - version: 0.13.13
   - `uv self upgrade`でビルドシステムも更新されたので、uvのバージョンと同一である。
 
-### ruff
+### Ruff
 
 - version: 0.17.7
 - Released: 2026-12-10
