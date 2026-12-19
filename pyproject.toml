@@ -34,3 +34,25 @@ extend-exclude = [
 ]
 respect-gitignore = false
 output-format = "grouped"
+
+[tool.tombi]
+toml-version = "v1.0.0"
+files.include = ["pyproject.toml"]
+files.respect-ignore-files = false
+
+[tool.tombi.lint.rules]
+dotted-keys-out-of-order = "error"
+key-empty = "error"
+tables-out-of-order = "error"
+
+[tool.tombi.schema]
+enabled = true
+strict = true
+format.rules.array-values-order.enabled = true
+format.rules.table-keys-order.enabled = true
+lint.rules.deprecated = "error"
+
+[[tool.tombi.schemas]]
+root = "tool.uv"
+path = "https://raw.githubusercontent.com/astral-sh/uv/0.13.13/uv.schema.json"
+include = ["pyproject.toml"]
