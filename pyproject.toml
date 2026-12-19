@@ -4,9 +4,7 @@ version = "0.1.0"
 description = "A uv-managed Python project template with CI"
 readme = "README.md"
 requires-python = ">=3.15"
-authors = [
-  { name = "Takanashi", email = "tnbirds314@gmail.com" }
-]
+authors = [{ name = "Takanashi", email = "tnbirds314@gmail.com" }]
 dependencies = []
 
 [project.scripts]
