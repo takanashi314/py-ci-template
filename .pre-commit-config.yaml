@@ -18,7 +18,6 @@ repos:
       - id: check-yaml
         args: [--allow-multiple-documents]
       - id: check-json
-      - id: check-toml
       - id: check-added-large-files
         args: [--maxkb=500]
       - id: check-merge-conflict
@@ -28,3 +27,19 @@ repos:
       - id: detect-private-key
       - id: check-executables-have-shebangs
       - id: check-shebang-scripts-are-executable
+
+  - repo: local
+    hooks:
+      # Tombiによる自動整形
+      - id: tombi-format-with-fix
+        name: Tombi Format With Fix
+        entry: uv run tombi format
+        language: unsupported
+        files: ^pyproject\.toml$
+
+      # Tombiによる静的解析（TOML構文、Lintルール、スキーマ）
+      - id: tombi-lint-without-fix
+        name: Tombi Lint Without Fix
+        entry: uv run tombi lint
+        language: unsupported
+        files: ^pyproject\.toml$
