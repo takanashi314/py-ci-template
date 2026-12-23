@@ -22,6 +22,10 @@
 - version: 0.17.7
 - Released: 2026-12-10
 
+### mypy
+
+- version: 2.5.0
+
 ### pre-commit
 
 - version: 4.7.0
