@@ -15,7 +15,7 @@
 ### uv_build
 
 - version: 0.13.13
-  - `uv self upgrade`でビルドシステムも更新されたので、uvのバージョンと同一である。
+  - `uv self update`でビルドシステムも更新されたので、uvのバージョンと同一である。
 
 ### Ruff
 
