@@ -26,6 +26,10 @@
 
 - version: 2.5.0
 
+### pytest
+
+- verison: 9.2.0
+
 ### pre-commit
 
 - version: 4.7.0
