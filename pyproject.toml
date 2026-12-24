@@ -28,6 +28,11 @@ cache_dir = ".dev_cache/.mypy_cache"
 files = ["src", "tests"]
 strict = true
 
+[tool.pytest]
+cache_dir = ".dev_cache/.pytest_cache"
+strict = true
+testpaths = ["tests"]
+
 [tool.ruff]
 cache-dir = ".dev_cache/.ruff_cache"
 include = [
