@@ -28,7 +28,7 @@
 
 ### pytest
 
-- verison: 9.2.0
+- version: 9.2.0
 
 ### pre-commit
 
