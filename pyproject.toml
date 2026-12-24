@@ -25,7 +25,7 @@ build-backend = "uv_build"
 
 [tool.mypy]
 cache_dir = ".dev_cache/.mypy_cache"
-files = ["src"]
+files = ["src", "tests"]
 strict = true
 
 [tool.ruff]
