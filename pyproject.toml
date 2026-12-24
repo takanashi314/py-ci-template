@@ -12,6 +12,7 @@ py-ci-template = "py_ci_template:main"
 
 [dependency-groups]
 dev = [
+  "mypy>=2.5.0",
   "pre-commit>=4.7.0",
   "ruff>=0.17.7",
   "tombi>=1.12.0",
@@ -20,6 +21,11 @@ dev = [
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.mypy]
+cache_dir = ".dev_cache/.mypy_cache"
+files = ["src"]
+strict = true
 
 [tool.ruff]
 cache-dir = ".dev_cache/.ruff_cache"
