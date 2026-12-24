@@ -14,6 +14,7 @@ py-ci-template = "py_ci_template:main"
 dev = [
   "mypy>=2.5.0",
   "pre-commit>=4.7.0",
+  "pytest>=9.2.0",
   "ruff>=0.17.7",
   "tombi>=1.12.0",
 ]
@@ -24,8 +25,13 @@ build-backend = "uv_build"
 
 [tool.mypy]
 cache_dir = ".dev_cache/.mypy_cache"
-files = ["src"]
+files = ["src", "tests"]
 strict = true
+
+[tool.pytest]
+cache_dir = ".dev_cache/.pytest_cache"
+strict = true
+testpaths = ["tests"]
 
 [tool.ruff]
 cache-dir = ".dev_cache/.ruff_cache"
