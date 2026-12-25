@@ -22,9 +22,9 @@
 
 > [!NOTE]
 >
-> - `uv init`実行時には、使用しているuvのバージョンが`uv_build`のバージョン要件の下限に設定される。
-> - ビルド時の`uv_build`のバージョンは`pyproject.toml`の`build-system.requires`で解決される。
-> - 今回は開発途中にローカル環境で`uv self update`を実行したため、それに合わせて`uv_build`のバージョン要件も更新した。
+> - `uv init`実行時には、使用しているuvのバージョンがuv_buildのバージョン要件の下限に設定される。
+> - ビルド時のuv_buildのバージョンは`pyproject.toml`の`build-system.requires`で解決される。
+> - 今回は開発途中にローカル環境で`uv self update`を実行したため、それに合わせてuv_buildのバージョン要件も更新した。
 > - [Astral公式ドキュメント](https://docs.astral.sh/uv/concepts/build-backend/)
 > - [Astral公式リポジトリのバージョン更新設定](https://github.com/astral-sh/uv/blob/0.14.0/pyproject.toml#L66-L77)
 
