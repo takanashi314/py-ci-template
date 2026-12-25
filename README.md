@@ -9,7 +9,6 @@
 ### uv
 
 - Version: 0.13.13
-- Released: 2026-12-04
 - Python: cpython-3.15.2-linux-x86_64-gnu
 
 ### uv_build
@@ -20,7 +19,6 @@
 ### Ruff
 
 - Version: 0.17.7
-- Released: 2026-12-10
 
 ### mypy
 
