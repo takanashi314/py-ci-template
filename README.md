@@ -1,45 +1,59 @@
 # py-ci-template
 
-## versions
-
 > [!IMPORTANT]
 >
 > In Development
 
-### uv
-
-- version: 0.13.13
-- Released: 2026-12-04
-- Installed: cpython-3.15.2-linux-x86_64-gnu
-
-### uv_build
-
-- version: 0.13.13
-  - `uv self upgrade`でビルドシステムも更新されたので、uvのバージョンと同一である。
-
-### Ruff
-
-- version: 0.17.7
-- Released: 2026-12-10
-
-### mypy
-
-- version: 2.5.0
-
-### pytest
-
-- version: 9.2.0
-
-### pre-commit
-
-- version: 4.7.0
-
-### pre-commit-hooks
-
-- version: 6.0.0
+## Tools
 
 > [!NOTE]
 >
-> `pre-commit-hooks`は依存関係に追加していない。
+> バッククォートは、コマンド、設定名、ファイル名に付ける。ツール名には付けない。
+
+### uv
+
+- Version: 0.13.13
+- Python: cpython-3.15.2-linux-x86_64-gnu
+
+### uv_build
+
+- Version: 0.13.13
+  - uvに同梱されており、原則としてuvと同じバージョン番号でリリースされる。
+
+> [!NOTE]
 >
-> `rev`に指定したバージョンを`pre-commit`が取得して使う。
+> - `uv init`実行時には、使用しているuvのバージョンがuv_buildのバージョン要件の下限に設定される。
+> - ビルド時のuv_buildのバージョンは`pyproject.toml`の`build-system.requires`で解決される。
+> - 今回は開発途中にローカル環境で`uv self update`を実行したため、それに合わせてuv_buildのバージョン要件も更新した。
+> - [Astral公式ドキュメント](https://docs.astral.sh/uv/concepts/build-backend/)
+> - [Astral公式リポジトリのバージョン更新設定](https://github.com/astral-sh/uv/blob/0.14.0/pyproject.toml#L66-L77)
+
+### Ruff
+
+- Version: 0.17.7
+
+### mypy
+
+- Version: 2.5.0
+
+### pytest
+
+- Version: 9.2.0
+
+### Tombi
+
+- Version: 1.12.0
+
+### pre-commit
+
+- Version: 4.7.0
+
+### pre-commit-hooks
+
+- Version: 6.0.0
+
+> [!NOTE]
+>
+> pre-commit-hooksは依存関係に追加していない。
+>
+> `rev`に指定したバージョンをpre-commitが取得して使う。
