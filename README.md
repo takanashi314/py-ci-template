@@ -30,6 +30,10 @@
 
 - Version: 9.2.0
 
+### Tombi
+
+- Version: 1.12.0
+
 ### pre-commit
 
 - Version: 4.7.0
