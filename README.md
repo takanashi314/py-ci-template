@@ -1,10 +1,10 @@
 # py-ci-template
 
-## versions
-
 > [!IMPORTANT]
 >
 > In Development
+
+## Tools
 
 ### uv
 
