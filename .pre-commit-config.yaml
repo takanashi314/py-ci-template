@@ -43,3 +43,10 @@ repos:
         entry: uv run tombi lint
         language: unsupported
         files: ^pyproject\.toml$
+
+      # Ruffによる静的解析 (自動修正なし)
+      - id: ruff-check-without-fix
+        name: Ruff Check Without Fix
+        entry: uv run --locked ruff check --force-exclude
+        language: unsupported
+        files: ^(src|tests|scripts)/.*\.py$
