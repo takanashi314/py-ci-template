@@ -27,6 +27,7 @@ build-backend = "uv_build"
 cache_dir = ".dev_cache/.mypy_cache"
 files = ["src", "tests"]
 strict = true
+exclude = ["/migrations/"]
 
 [tool.pytest]
 cache_dir = ".dev_cache/.pytest_cache"
