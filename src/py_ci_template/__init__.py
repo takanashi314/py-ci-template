@@ -7,8 +7,8 @@ def hello_with_time_stamp() -> None:
     print(f"[{now:%H:%M:%S %Z}] Hello from py-ci-template!")
 
 
-def hello_to_name(user_name: str) -> None:
-    print(f"Hello, {user_name}!")
+def hello_to_name(user_name: str) -> str:
+    return f"Hello, {user_name}!"
 
 
 def main() -> None:
