@@ -57,3 +57,11 @@ repos:
         entry: uv run --locked ruff format --force-exclude
         language: unsupported
         files: ^(src|tests|scripts)/.*\.py$
+
+      # mypyによる静的型検査
+      - id: mypy-check
+        name: Mypy Check
+        entry: uv run --locked mypy
+        language: unsupported
+        files: ^(src|tests)/.*\.py$
+        pass_filenames: false
