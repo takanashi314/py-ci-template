@@ -1,13 +1,25 @@
-# scripts/は、自由にコードを書いて検証するための場所。
-#
-# 気軽に書けるように、mypyの検査対象から外している。型注釈は書かなくてよい。
-# Ruffによる検査と整形は、src/やtests/と同じように行われる。
-#
-# このファイルは見本なので、不要なら削除してよい。
-from datetime import datetime
-from zoneinfo import ZoneInfo
+# scripts/は、コードを書いて検証などするための場所。
+# 型注釈は書かなくてよいように、mypyの検査対象から外している。
+# Ruffによる検査と整形は行われる。
+# このファイルは例なので、不要なら削除してよい。
 
+# /// script
+# requires-python = ">=3.15"
+# dependencies = ["rich"]
+# ///
 
-def show_migrated_at(name):
-    now = datetime.now(ZoneInfo("Asia/Tokyo"))
-    print(f"[{now:%H:%M:%S %Z}] {name} migrated!")
+# pyright: reportMissingImports=false
+
+import tomllib
+from pathlib import Path
+
+from rich.console import Console
+from rich.table import Table
+
+pyproject = tomllib.loads(Path("pyproject.toml").read_text())
+
+table = Table("Dev-Tool", "Version", title="\n開発時依存ツール")
+for tool in pyproject["dependency-groups"]["dev"]:
+    table.add_row(*tool.split(">="))
+
+Console().print(table)
