@@ -70,6 +70,7 @@ repos:
       - id: tests
         name: Pytest Test Without Coverage
         entry: uv run --locked pytest
+        always_run: true
         language: unsupported
         files: ^(tests)/.*\.py$
         pass_filenames: false
