@@ -69,8 +69,9 @@ repos:
      # pytestによるテスト
       - id: tests
         name: Pytest Test Without Coverage
-        entry: uv run --locked pytest
+        entry: uv run --locked pytest -v
         always_run: true
+        verbose: true
         language: unsupported
         files: ^(tests)/.*\.py$
         pass_filenames: false
