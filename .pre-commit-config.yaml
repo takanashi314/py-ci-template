@@ -73,6 +73,5 @@ repos:
         always_run: true
         verbose: true
         language: unsupported
-        files: ^(tests)/.*\.py$
         pass_filenames: false
         stages: [pre-push]
